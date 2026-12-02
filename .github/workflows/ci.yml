@@ -1,0 +1,36 @@
+# Full checks for pull requests, including browser tests (Playwright) with
+# automated accessibility checks (axe-core). Can also be started by hand.
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Static checks, unit tests, translations, build and links
+        run: npm run check
+
+      - name: Strict translation check (every string translated)
+        run: npm run i18n:check -- --strict
+        continue-on-error: true
+
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+
+      - name: Browser and accessibility tests
+        run: npm run test:e2e

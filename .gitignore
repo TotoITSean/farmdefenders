@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Test artefacts
+test-results/
+playwright-report/
+screenshots/
+
+# Local tooling / editor / OS files (never commit these)
+.claude/
+.claude-config/
+.mcp-memory/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

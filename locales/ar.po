@@ -1,0 +1,739 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: farmdefenders-site\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+#. Short description of the game (home page introduction, footer and search engines).
+#. Used on: (every page), /, /404.html
+msgid "Farm Defenders is a 3D farm simulation game spanning the entire continent of Africa. Create farms in every environment, from the lush tropics to the barren deserts. Grow your crops and become wealthy all while preventing disease, pests, and maximizing yield using real-life African farming techniques. The simulation is realistic to the details of the local soil type, weather, and natural challenges."
+msgstr "Farm Defenders لعبة محاكاة زراعية ثلاثية الأبعاد تدور أحداثها في أرجاء القارة الأفريقية كلها. أنشئ مزارعك في كل البيئات، من المناطق الاستوائية الوارفة إلى الصحاري القاحلة. ازرع محاصيلك واصنع ثروتك، وفي الوقت نفسه احمِ مزرعتك من الأمراض والآفات وارفع إنتاجك إلى أقصى حد باستخدام تقنيات زراعية أفريقية مطبّقة على أرض الواقع. والمحاكاة واقعية حتى في أدق التفاصيل: نوع التربة المحلية، والطقس، والتحديات الطبيعية."
+
+#. Used on: (every page), /, /404.html
+msgid "Farm Defenders Africa title screen"
+msgstr "الشاشة الافتتاحية للعبة Farm Defenders: أفريقيا"
+
+#. Tagline used in the browser tab title of the home page.
+#. Used on: (every page), /
+msgid "3D farm simulation game set in Africa"
+msgstr "لعبة محاكاة زراعية ثلاثية الأبعاد في أفريقيا"
+
+#. Used on: /
+msgid "Download the Windows beta"
+msgstr "نزّل النسخة التجريبية لنظام Windows"
+
+#. Used on: /
+msgid "View all screenshots"
+msgstr "اعرض كل لقطات الشاشة"
+
+#. Used on: /
+msgid "Explore the game"
+msgstr "استكشف اللعبة"
+
+#. Used on: /
+msgid "Previous screenshot"
+msgstr "لقطة الشاشة السابقة"
+
+#. Used on: /
+msgid "Next screenshot"
+msgstr "لقطة الشاشة التالية"
+
+#. Used on: /, /screen-shots/
+msgid "Navigate Africa, and farm all the major climatic zones"
+msgstr "تنقّل في أرجاء أفريقيا، وازرع في كل المناطق المناخية الكبرى"
+
+#. Used on: /, /screen-shots/
+msgid "Farm coffee in the hills"
+msgstr "ازرع البن على التلال"
+
+#. Used on: /, /screen-shots/
+msgid "Use modern technology to gather huge yields on modern farms"
+msgstr "استخدم التكنولوجيا الحديثة لتحصد محاصيل وفيرة في المزارع العصرية"
+
+#. Used on: /, /screen-shots/
+msgid "Use man-made dams to irrigate your farm"
+msgstr "استخدم السدود الاصطناعية لري مزرعتك"
+
+#. Used on: /, /screen-shots/
+msgid "Use drip irrigation to farm even in the desert"
+msgstr "استخدم الري بالتنقيط لتزرع حتى في الصحراء"
+
+#. Used on: /, /screen-shots/
+msgid "Terrace the land to defeat erosion and help your farm succeed"
+msgstr "حوّل الأرض إلى مدرّجات لتتغلب على انجراف التربة وتضمن نجاح مزرعتك"
+
+#. Used on: /, /screen-shots/
+msgid "Exploit modern hybrid seeds and techniques to make a powerful farm"
+msgstr "استفد من البذور الهجينة والتقنيات الحديثة لتبني مزرعة قوية"
+
+#. Used on: /, /screen-shots/
+msgid "Grow your crops together to take advantage of each crop’s unique traits"
+msgstr "ازرع محاصيلك متجاورة لتستفيد من الخصائص الفريدة لكل محصول"
+
+#. Used on: /, /screen-shots/
+msgid "Use a variety of techniques with a variety of crops to make this subsistence farm successful"
+msgstr "استخدم تقنيات متنوعة مع محاصيل متنوعة لإنجاح مزرعة الكفاف هذه"
+
+#. Used on: /, /screen-shots/
+msgid "Farm your field with difficult challenges – avoid tilling the field to keep nutrition in the soil"
+msgstr "ازرع حقلك في مواجهة تحديات صعبة – تجنّب حراثة الحقل لتحافظ على المغذيات في التربة"
+
+#. Used on: /
+msgid "This game was specifically created for people who want to pursue careers in economic development (and people who like challenging strategy simulations). The bottom of the “income pyramid” represents some 1 billion of the world’s poorest persons making a living from subsistence agriculture. If we think of small farms as micro-enterprises, then smallholder farmers are entrepreneurs facing some of the world’s worst business conditions. One key to poverty alleviation is increasing the profitability of small agricultural enterprises. If you want to help the world’s poorest citizens, and you cannot beat this game, you are probably not qualified for the job! Do you want to become qualified? Then beat the game!"
+msgstr "صُمّمت هذه اللعبة خصيصًا لمن يطمحون إلى العمل في مجال التنمية الاقتصادية (ولمحبي ألعاب المحاكاة الاستراتيجية الصعبة). ففي قاعدة «هرم الدخل» نحو مليار شخص من أفقر سكان العالم يكسبون قوتهم من زراعة الكفاف. وإذا نظرنا إلى المزارع الصغيرة على أنها مشاريع متناهية الصغر، فإن صغار المزارعين رواد أعمال يواجهون بعضًا من أسوأ بيئات الأعمال في العالم. ومن مفاتيح الحد من الفقر زيادة ربحية المشاريع الزراعية الصغيرة. إذا كنت تريد مساعدة أفقر سكان العالم ولم تستطع التغلب على هذه اللعبة، فأنت على الأرجح لست مؤهلًا لهذه المهمة! هل تريد أن تصبح مؤهلًا؟ إذن، تغلّب على اللعبة!"
+
+#. Keep the <link>…</link> tags around the word that links to the farming databases.
+#. Used on: /
+msgid "If you think starting a business is hard, try farming in Africa on less than $2 a day! Here is your chance. Start with a simple farm, learn about your soil, improve its health, plant the right crops at the right time, fight off pests and diseases, harvest at the right time, then store and market the crop. Using actual soil, climate, botanical, and ecological data, each farm has been rigorously modeled to reflect real world conditions. With other players, you can also share experience points you earn within the game to create clubs, cooperatives, associations, and trading partners. These cooperative strategies (i.e. to join forces with other players) reduce your costs within the game, but also allow you to sell at higher prices. Please feel free to share your farming insights with other players in our forum, or learn more about farming using our <link>databases</link>."
+msgstr "إذا كنت تظن أن تأسيس مشروع تجاري أمر صعب، فجرّب الزراعة في أفريقيا بأقل من دولارين في اليوم! هذه فرصتك. ابدأ بمزرعة بسيطة، وتعرّف على تربتك، وحسّن صحتها، وازرع المحاصيل المناسبة في الوقت المناسب، وتصدَّ للآفات والأمراض، واحصد في الوقت المناسب، ثم خزّن المحصول وسوّقه. واستنادًا إلى بيانات حقيقية عن التربة والمناخ والنباتات والنظم البيئية، صُمّم نموذج كل مزرعة بدقة صارمة ليعكس ظروف العالم الحقيقي. ويمكنك أيضًا أن تتشارك مع لاعبين آخرين نقاط الخبرة التي تكسبها في اللعبة، لتأسيس نوادٍ وتعاونيات وجمعيات وإيجاد شركاء تجاريين. وهذه الاستراتيجيات التعاونية (أي توحيد الجهود مع لاعبين آخرين) لا تخفّض تكاليفك داخل اللعبة فحسب، بل تتيح لك أيضًا البيع بأسعار أعلى. لا تتردد في مشاركة خبراتك الزراعية مع اللاعبين الآخرين في منتدانا، أو تعلّم المزيد عن الزراعة من خلال <link>قواعد بياناتنا</link>."
+
+#. {email} is an e-mail address written out in words; it is not translated.
+#. Used on: /
+msgid "This game was financially supported by INSEAD, the Bill and Melinda Gates Foundation, and ICON Group International, Inc. If you would like a simulation developed for your organization or region, please contact {email}."
+msgstr "حظيت هذه اللعبة بدعم مالي من كلية INSEAD ومؤسسة بيل وميليندا غيتس وشركة ICON Group International, Inc. وإذا كنت ترغب في تطوير محاكاة خاصة بمؤسستك أو منطقتك، فيُرجى التواصل معنا عبر {email}."
+
+#. Used on: /
+msgid "Enjoy!"
+msgstr "استمتع باللعب!"
+
+#. List of game genres.
+#. Used on: /
+msgid "Strategy, Simulation, Sandbox"
+msgstr "استراتيجية، محاكاة، لعب حر"
+
+#. Used on: /, /play-farm-defenders/
+msgid "To Be Announced"
+msgstr "سيُعلَن لاحقًا"
+
+#. Used on: /
+msgid "Single Player"
+msgstr "لاعب فردي"
+
+#. Used on: (every page), /, /404.html
+msgid "About the game"
+msgstr "عن اللعبة"
+
+#. Used on: /
+msgid "At a glance"
+msgstr "لمحة سريعة"
+
+#. Used on: /
+msgid "Genre"
+msgstr "النوع"
+
+#. Used on: /
+msgid "Beta Release Date (Windows)"
+msgstr "موعد إصدار النسخة التجريبية (Windows)"
+
+#. Used on: /
+msgid "Beta Release Date (Mac)"
+msgstr "موعد إصدار النسخة التجريبية (Mac)"
+
+#. Used on: /
+msgid "Game mode"
+msgstr "نمط اللعب"
+
+#. Call-to-action button that leads to the download page.
+#. Used on: /
+msgid "Play Africa"
+msgstr "العب في أفريقيا"
+
+#. Used on: /
+msgid "View all videos"
+msgstr "شاهد كل الفيديوهات"
+
+#. Operating system (label in the system requirements).
+#. Used on: /
+msgid "OS"
+msgstr "نظام التشغيل"
+
+#. Used on: /
+msgid "Processor"
+msgstr "المعالج"
+
+#. Used on: /
+msgid "Memory"
+msgstr "الذاكرة"
+
+#. Used on: /
+msgid "Graphics"
+msgstr "بطاقة الرسوميات"
+
+#. Used on: /
+msgid "Shader Model 3 with {vram} VRAM"
+msgstr "Shader Model 3 مع ذاكرة فيديو (VRAM) بسعة {vram}"
+
+#. Used on: /
+msgid "{os1}, or {os2} (Latest Version)"
+msgstr "{os1} أو {os2} (أحدث إصدار)"
+
+#. {name} is a processor brand or model, e.g. "Intel® Core 2 Duo".
+#. Used on: /
+msgid "{name} processor"
+msgstr "معالج {name}"
+
+#. Graphics cards; {gpu1} and {gpu2} are product names.
+#. Used on: /
+msgid "{gpu1} or {gpu2} or better"
+msgstr "{gpu1} أو {gpu2} أو أفضل"
+
+#. Used on: /
+msgid "{amount} GB available HD space"
+msgstr "{amount} غيغابايت من المساحة المتاحة على القرص الصلب"
+
+#. Used on: /
+msgid "{amount} GB RAM"
+msgstr "{amount} غيغابايت من ذاكرة RAM"
+
+#. Used on: /
+msgid "DVD-ROM drive"
+msgstr "محرك أقراص DVD-ROM"
+
+#. Used on: /
+msgid "Broadband Internet connection"
+msgstr "اتصال إنترنت عريض النطاق"
+
+#. Used on: /
+msgid "{resolution} minimum display resolution"
+msgstr "دقة عرض لا تقل عن {resolution}"
+
+#. Used on: /
+msgid "{os} (Latest Version)"
+msgstr "{os} (أحدث إصدار)"
+
+#. Used on: /
+msgid "{amount} GB system RAM"
+msgstr "{amount} غيغابايت من ذاكرة النظام (RAM)"
+
+#. Heading: minimum system requirements.
+#. Used on: /
+msgid "Minimum"
+msgstr "الحد الأدنى"
+
+#. Heading: recommended system requirements.
+#. Used on: /
+msgid "Recommended"
+msgstr "الموصى به"
+
+#. Used on: /
+msgid "PC System Requirements"
+msgstr "متطلبات النظام للحاسوب الشخصي (PC)"
+
+#. Used on: /
+msgid "Mac Requirements"
+msgstr "متطلبات النظام لأجهزة Mac"
+
+#. Used on: /
+msgid "System requirements"
+msgstr "متطلبات النظام"
+
+#. Used on: (every page), /, /404.html
+msgid "Home"
+msgstr "الرئيسية"
+
+#. Search status, announced to screen readers. {count} is a number, {query} the search terms.
+#. Used on: (browser scripts), /404.html
+msgid "{count} result for “{query}”"
+msgid_plural "{count} results for “{query}”"
+msgstr[0] "لا توجد نتائج للبحث عن «{query}»"
+msgstr[1] "نتيجة واحدة للبحث عن «{query}»"
+msgstr[2] "نتيجتان للبحث عن «{query}»"
+msgstr[3] "{count} نتائج للبحث عن «{query}»"
+msgstr[4] "{count} نتيجة للبحث عن «{query}»"
+msgstr[5] "{count} نتيجة للبحث عن «{query}»"
+
+#. Search status when nothing matched.
+#. Used on: (browser scripts), /404.html
+msgid "No results for “{query}”. Try a different or shorter word."
+msgstr "لا توجد نتائج للبحث عن «{query}». جرّب كلمة مختلفة أو أقصر."
+
+#. Used on: (browser scripts), /404.html
+msgid "Type a word to search the site, for example a crop, a technique or a name."
+msgstr "اكتب كلمة للبحث في الموقع، مثل محصول أو تقنية أو اسم."
+
+#. Used on: (browser scripts), /404.html
+msgid "Loading search…"
+msgstr "جارٍ تحميل البحث…"
+
+#. Used on: (browser scripts), /404.html
+msgid "Search is not available right now. Please try again later."
+msgstr "البحث غير متاح حاليًا. يُرجى المحاولة مرة أخرى لاحقًا."
+
+#. Accessible name of the full-screen image viewer dialog.
+#. Used on: (browser scripts), /404.html
+msgid "Image viewer"
+msgstr "عارض الصور"
+
+#. Position in the image viewer, e.g. "Image 3 of 16".
+#. Used on: (browser scripts), /404.html
+msgid "Image {current} of {total}"
+msgstr "الصورة {current} من {total}"
+
+#. Used on: (browser scripts), /404.html
+msgid "Close image viewer"
+msgstr "أغلق عارض الصور"
+
+#. Used on: (browser scripts), /404.html
+msgid "Previous image"
+msgstr "الصورة السابقة"
+
+#. Used on: (browser scripts), /404.html
+msgid "Next image"
+msgstr "الصورة التالية"
+
+#. Position in the home page carousel, e.g. "Screenshot 2 of 10".
+#. Used on: (browser scripts), /404.html
+msgid "Screenshot {current} of {total}"
+msgstr "لقطة الشاشة {current} من {total}"
+
+#. Used on: (every page), /404.html
+msgid "Skip to main content"
+msgstr "انتقل إلى المحتوى الرئيسي"
+
+#. Main menu item linking to the download page.
+#. Used on: (every page), /404.html
+msgid "Play Beta"
+msgstr "العب النسخة التجريبية"
+
+#. Main menu item and title of the screenshots page.
+#. Used on: (every page), /404.html, /screen-shots/
+msgid "Pics"
+msgstr "صور"
+
+#. Used on: (every page), /404.html, /gameplay/
+msgid "Videos"
+msgstr "فيديوهات"
+
+#. Main menu item linking to the totoGEO farming database.
+#. Used on: (every page), /404.html
+msgid "Farm Facts"
+msgstr "حقائق زراعية"
+
+#. Used on: (every page), /404.html, /help-real-farmers/
+msgid "Help Real Farmers"
+msgstr "ساعد مزارعين حقيقيين"
+
+#. Used on: (every page), /404.html, /credits/
+msgid "Credits"
+msgstr "فريق العمل"
+
+#. Screen-reader hint after links that leave the site.
+#. Used on: (every page), /404.html, /help-real-farmers/
+msgid "(external site)"
+msgstr "(موقع خارجي)"
+
+#. Used on: (every page), /404.html
+msgid "Menu"
+msgstr "القائمة"
+
+#. Accessible name of the main navigation landmark.
+#. Used on: (every page), /404.html
+msgid "Main"
+msgstr "القائمة الرئيسية"
+
+#. Used on: (every page), /404.html, /search/
+msgid "Search the site"
+msgstr "ابحث في الموقع"
+
+#. Used on: (every page), /404.html
+msgid "Search…"
+msgstr "ابحث…"
+
+#. Used on: (every page), /404.html, /search/
+msgctxt "button"
+msgid "Search"
+msgstr "ابحث"
+
+#. Prefix read by screen readers before the current language name in the language menu button.
+#. Used on: (every page), /404.html
+msgid "Language:"
+msgstr "اللغة:"
+
+#. Used on: (every page), /404.html
+msgid "totoGEO app (beta)"
+msgstr "تطبيق totoGEO (نسخة تجريبية)"
+
+#. Used on: (every page), /404.html
+msgid "Theory of Change"
+msgstr "نظرية التغيير"
+
+#. Used on: (every page), /404.html
+msgid "Partnering"
+msgstr "الشراكة"
+
+#. Used on: (every page), /404.html
+msgid "Contact Us"
+msgstr "اتصل بنا"
+
+#. Used on: (every page), /404.html
+msgid "Explore"
+msgstr "استكشف"
+
+#. Used on: (every page), /404.html, /search/
+msgctxt "page title"
+msgid "Search"
+msgstr "البحث"
+
+#. Used on: (every page), /404.html
+msgid "Related sites"
+msgstr "مواقع ذات صلة"
+
+#. Copyright line in the footer.
+#. Used on: (every page), /404.html
+msgid "© Copyright 2012 – Farm Defenders"
+msgstr "© حقوق النشر 2012 – Farm Defenders"
+
+#. Used on: /play-farm-defenders/
+msgid "Play Farm Defenders"
+msgstr "العب Farm Defenders"
+
+#. Used on: /play-farm-defenders/
+msgid "Farm Defenders is available for beta play on the Windows platform."
+msgstr "النسخة التجريبية من Farm Defenders متاحة للعب على نظام Windows."
+
+#. "v.998" is the version number of the beta.
+#. Used on: /play-farm-defenders/
+msgid "Download and play Farm Defenders Windows Beta v.998"
+msgstr "نزّل النسخة التجريبية v.998 من Farm Defenders لنظام Windows والعبها"
+
+#. Installation step 1. Keep the <link>…</link> tags around the name of the file to download.
+#. Used on: /play-farm-defenders/
+msgid "Download <link>Farm Defenders Windows Beta v.998</link> setup file"
+msgstr "نزّل ملف إعداد <link>النسخة التجريبية v.998 من Farm Defenders لنظام Windows</link>"
+
+#. Used on: /play-farm-defenders/
+msgid "Run the setup file to install Farm Defenders."
+msgstr "لتثبيت Farm Defenders، شغّل ملف الإعداد."
+
+#. Used on: /play-farm-defenders/
+msgid "Specify the render quality for the game – Low, Medium, or High based on the quality of your computer hardware, if the game runs slowly, restart it and choose a lower quality"
+msgstr "حدّد جودة العرض في اللعبة – منخفضة أو متوسطة أو عالية – حسب مواصفات جهاز الحاسوب لديك؛ وإذا كانت اللعبة تعمل ببطء، فأعد تشغيلها واختر جودة أقل"
+
+#. Used on: /play-farm-defenders/
+msgid "Download for Windows"
+msgstr "نزّل لنظام Windows"
+
+#. Details shown under the download button. {type} is the file type, {size} the file size.
+#. Used on: /play-farm-defenders/
+msgid "Setup file ({type}, {size})"
+msgstr "ملف الإعداد ({type}، {size})"
+
+#. Used on: /play-farm-defenders/
+msgid "Mac version: {status}"
+msgstr "إصدار Mac: {status}"
+
+#. Used on: /play-farm-defenders/, /screen-shots/
+msgid "Regroup back at home and improve your village with your proceeds"
+msgstr "عُد إلى ديارك لتستجمع قواك، وطوّر قريتك بما جنيته من أرباح"
+
+#. Used on: /play-farm-defenders/
+msgid "Check the system requirements"
+msgstr "تحقّق من متطلبات النظام"
+
+#. Browser tab title: page name and site name.
+#. Used on: (every page), /404.html
+msgid "{page} – {site}"
+msgstr "{page} – {site}"
+
+#. Used on: /screen-shots/
+msgid "Screenshots from Farm Defenders and photos from our focus group. Select an image to see it in full size."
+msgstr "لقطات شاشة من لعبة Farm Defenders وصور من مجموعة التركيز لدينا. اختر صورة لعرضها بالحجم الكامل."
+
+#. Used on: /screen-shots/
+msgid "Screenshots"
+msgstr "لقطات الشاشة"
+
+#. Used on: /screen-shots/
+msgid "Focus group"
+msgstr "مجموعة التركيز"
+
+#. Used on: /screen-shots/
+msgid "Welcome to Farm Defenders"
+msgstr "مرحبًا بك في Farm Defenders"
+
+#. Used on: /screen-shots/
+msgid "Take advantage of farming with animals"
+msgstr "استفد من الحيوانات في أعمال الزراعة"
+
+#. Used on: /screen-shots/
+msgid "Use Zai holes to harvest crops in the most inhospitable conditions"
+msgstr "استخدم حُفر الزاي لتحصد محاصيلك في أقسى الظروف"
+
+#. Used on: /screen-shots/
+msgid "Beat erosion using modern natural techniques"
+msgstr "تغلّب على انجراف التربة بتقنيات طبيعية حديثة"
+
+#. Used on: /screen-shots/
+msgid "Rotate different crops for maximum potential"
+msgstr "اتّبع الدورة الزراعية بين محاصيل مختلفة لتحقق أقصى إنتاج"
+
+#. Used on: /screen-shots/
+msgid "Our focus group learns the game and offers feedback"
+msgstr "أعضاء مجموعة التركيز يتعرّفون على اللعبة ويقدّمون ملاحظاتهم"
+
+#. Used on: /screen-shots/
+msgid "Two focus group participants play Farm Defenders on a laptop"
+msgstr "مشاركان من مجموعة التركيز يلعبان Farm Defenders على حاسوب محمول"
+
+#. Used on: /screen-shots/
+msgid "A focus group participant plays Farm Defenders on a desktop computer"
+msgstr "أحد المشاركين في مجموعة التركيز يلعب Farm Defenders على حاسوب مكتبي"
+
+#. Used on: /screen-shots/
+msgid "Several focus group participants play the game at computers in a test room"
+msgstr "عدد من المشاركين في مجموعة التركيز يلعبون اللعبة على أجهزة حاسوب في غرفة الاختبار"
+
+#. Used on: /gameplay/
+msgid "Farm Defenders features elements inspired by these videos. Have a look and see how farming and land management progress in Africa!"
+msgstr "تضم لعبة Farm Defenders عناصر مستوحاة من هذه الفيديوهات. ألقِ نظرة وشاهد كيف تتطور الزراعة وإدارة الأراضي في أفريقيا!"
+
+#. Used on: /gameplay/
+msgid "Videos are hosted on YouTube and only load when you press play."
+msgstr "الفيديوهات مستضافة على YouTube، ولا تُحمَّل إلا عندما تضغط على زر التشغيل."
+
+#. Used on: /gameplay/
+msgid "This video is no longer available."
+msgstr "لم يعد هذا الفيديو متاحًا."
+
+#. Used on: /gameplay/
+msgid "Land Restoration"
+msgstr "استصلاح الأراضي"
+
+#. Used on: /gameplay/
+msgid "Play video: {title}"
+msgstr "شغّل الفيديو: {title}"
+
+#. Used on: /gameplay/
+msgid "Trees"
+msgstr "الأشجار"
+
+#. Used on: /gameplay/
+msgid "Fanya Juu Terraces"
+msgstr "مدرّجات فانيا جو"
+
+#. Used on: /gameplay/
+msgid "Zaï Holes"
+msgstr "حُفر الزاي"
+
+#. Used on: /gameplay/
+msgid "Stone Lines"
+msgstr "الخطوط الحجرية"
+
+#. Used on: /gameplay/
+msgid "Evergreen Agriculture"
+msgstr "الزراعة دائمة الخضرة"
+
+#. Used on: /gameplay/
+msgid "Adapting to Climate Change"
+msgstr "التكيّف مع تغيّر المناخ"
+
+#. Used on: /gameplay/
+msgid "Commercial Farming in Africa"
+msgstr "الزراعة التجارية في أفريقيا"
+
+#. Used on: /gameplay/
+msgid "Coffee Revolution in Rwanda"
+msgstr "ثورة البن في رواندا"
+
+#. Used on: /gameplay/
+msgid "Soil Management – Part {part}"
+msgstr "إدارة التربة – الجزء {part}"
+
+#. Used on: /gameplay/
+msgid "Sand Dams"
+msgstr "السدود الرملية"
+
+#. Used on: /gameplay/
+msgid "Irrigation Towers"
+msgstr "أبراج الري"
+
+#. Used on: /gameplay/
+msgid "Irrigation using Wastewater"
+msgstr "الري بالمياه المستعملة"
+
+#. Used on: /gameplay/
+msgid "Cooperative Strategies & Community-led approaches – Part {part}"
+msgstr "الاستراتيجيات التعاونية والنُّهج التي يقودها المجتمع – الجزء {part}"
+
+#. Used on: /help-real-farmers/
+msgid "Organizations that support smallholder farmers in real life."
+msgstr "منظمات تدعم صغار المزارعين على أرض الواقع."
+
+#. Shown next to an organization whose website has closed.
+#. Used on: /help-real-farmers/
+msgid "website no longer available"
+msgstr "لم يعد الموقع متاحًا"
+
+#. Used on: /help-real-farmers/
+msgid "Rural Radio"
+msgstr "الإذاعة الريفية"
+
+#. Used on: /help-real-farmers/
+msgid "Community Knowledge Workers"
+msgstr "عاملو المعرفة في المجتمعات المحلية"
+
+#. Used on: /help-real-farmers/
+msgid "Technology"
+msgstr "التكنولوجيا"
+
+#. Used on: /help-real-farmers/
+msgid "Micro-Finance"
+msgstr "التمويل الأصغر"
+
+#. Used on: /help-real-farmers/
+msgid "Village Support"
+msgstr "دعم القرى"
+
+#. Used on: /help-real-farmers/
+msgid "Other"
+msgstr "أخرى"
+
+#. Used on: /credits/
+msgid "The people and organizations who made Farm Defenders."
+msgstr "الأشخاص والمؤسسات الذين صنعوا لعبة Farm Defenders."
+
+#. Heading of the list of translators; each name is followed by the languages they translated into.
+#. Used on: /credits/
+msgid "Translators (Language)"
+msgstr "المترجمون (اللغة)"
+
+#. Used on: /credits/
+msgid "Director – Lead Designer"
+msgstr "المخرج – المصمم الرئيسي"
+
+#. Used on: /credits/
+msgid "Lead Programmer"
+msgstr "المبرمج الرئيسي"
+
+#. Used on: /credits/
+msgid "Lead Level Designer – Lead Artist"
+msgstr "مصمم المراحل الرئيسي – الفنان الرئيسي"
+
+#. Used on: /credits/
+msgid "Lead Engineer"
+msgstr "المهندس الرئيسي"
+
+#. Used on: /credits/
+msgid "Managing Programmer"
+msgstr "مدير فريق البرمجة"
+
+#. Used on: /credits/
+msgid "Senior Script Programmer"
+msgstr "كبير مبرمجي النصوص البرمجية"
+
+#. Used on: /credits/
+msgid "Senior Programmers"
+msgstr "كبار المبرمجين"
+
+#. Used on: /credits/
+msgid "Programmers"
+msgstr "المبرمجون"
+
+#. Used on: /credits/
+msgid "Executive Producer"
+msgstr "المنتج التنفيذي"
+
+#. Used on: /credits/
+msgid "Editors"
+msgstr "المحررون"
+
+#. Used on: /credits/
+msgid "Translations Manager"
+msgstr "مدير الترجمات"
+
+#. Used on: /credits/
+msgid "Project Director"
+msgstr "مدير المشروع"
+
+#. Used on: /credits/
+msgid "Assistant Director"
+msgstr "المدير المساعد"
+
+#. Used on: /credits/
+msgid "Concept Authors"
+msgstr "أصحاب الفكرة"
+
+#. Used on: /credits/
+msgid "Concept Designer"
+msgstr "مصمم الفكرة"
+
+#. Used on: /credits/
+msgid "Lead Advisors"
+msgstr "المستشارون الرئيسيون"
+
+#. Used on: /credits/
+msgid "Advisors"
+msgstr "المستشارون"
+
+#. Used on: /credits/
+msgid "Game engine by"
+msgstr "محرك اللعبة"
+
+#. Used on: /credits/
+msgid "Weather effects by"
+msgstr "مؤثرات الطقس"
+
+#. Used on: /credits/
+msgid "Models by"
+msgstr "النماذج ثلاثية الأبعاد"
+
+#. Used on: /credits/
+msgid "Sound effects by"
+msgstr "المؤثرات الصوتية"
+
+#. Used on: /credits/
+msgid "Climate data from"
+msgstr "بيانات المناخ"
+
+#. Used on: /credits/
+msgid "Characters & core animation from"
+msgstr "الشخصيات والرسوم المتحركة الأساسية"
+
+#. Used on: /credits/
+msgid "Crop Calendars by"
+msgstr "تقاويم المحاصيل"
+
+#. Used on: /credits/
+msgid "Translation Management"
+msgstr "إدارة الترجمة"
+
+#. Used on: /credits/
+msgid "Crop Hero"
+msgstr "أبطال المحاصيل"
+
+#. Used on: /credits/
+msgid "Special thanks to"
+msgstr "شكر خاص"
+
+#. Used on: /credits/
+msgid "Financial Support from"
+msgstr "الدعم المالي"
+
+#. Used on: /search/
+msgid "Search the Farm Defenders website."
+msgstr "ابحث في موقع Farm Defenders."
+
+#. Used on: /search/
+msgid "Search needs JavaScript. You can also browse the pages from the menu."
+msgstr "يتطلب البحث تفعيل JavaScript. ويمكنك أيضًا تصفّح الصفحات من القائمة."
+
+#. Used on: /404.html
+msgid "Page not found"
+msgstr "الصفحة غير موجودة"
+
+#. Used on: /404.html
+msgid "Sorry, we could not find that page. It may have moved when the website was redesigned."
+msgstr "عذرًا، لم نتمكن من العثور على هذه الصفحة. ربما نُقلت عند إعادة تصميم الموقع."
+
+#. Used on: /404.html
+msgid "Go to the home page"
+msgstr "انتقل إلى الصفحة الرئيسية"
+
+#~ msgid "Close menu"
+#~ msgstr "أغلق القائمة"
+
