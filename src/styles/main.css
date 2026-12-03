@@ -768,10 +768,11 @@ html:lang(ar) .steps li::before {
   background: #8a929c;
 }
 
-/* Pics page: one centred column, as on the original */
+/* Pics page: one column of pictures, each as wide as the content box and
+   centred, with the caption centred underneath. */
 .pictures {
-  display: grid;
-  justify-items: center;
+  display: flex;
+  flex-direction: column;
   gap: 1.5rem;
   margin: 0;
   padding: 0.5rem 0;
@@ -779,7 +780,7 @@ html:lang(ar) .steps li::before {
 }
 
 .picture {
-  inline-size: min(300px, 100%);
+  inline-size: 100%;
   margin: 0;
   text-align: center;
 }

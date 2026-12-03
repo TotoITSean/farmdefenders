@@ -11,13 +11,13 @@ export function renderPics(ctx: PageContext): PageOutput {
   const description = t('Screenshots from Farm Defenders and photos from our focus group. Select an image to see it in full size.');
   const search: SearchDoc[] = [];
 
-  // As on the original page: one centred column of images, focus group
-  // photos first, each image opening the full-size version.
+  // As on the original page: one column of images, focus group photos
+  // first, each image opening the full-size version.
   const figure = (image: GalleryImage): SafeHtml => {
     const caption = t(image.caption);
     const alt = image.alt ? t(image.alt) : caption;
     search.push({ t: caption, p: title, u: `#${image.slug}`, x: alt === caption ? '' : alt });
-    const img = galleryImg(ctx, image, alt, { sizes: '(min-width: 22rem) 300px, 92vw' });
+    const img = galleryImg(ctx, image, alt, { sizes: '(min-width: 60rem) 555px, 94vw' });
     const showCaption = image.showCaption !== false;
     return html`<li>
       <figure class="picture" id="${image.slug}">

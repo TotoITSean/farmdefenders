@@ -273,17 +273,38 @@ Pull requests run `.github/workflows/ci.yml`, which adds the browser and accessi
 
 ### Custom domain (farmdefenders.org)
 
-1. Go to **Settings → Pages → Custom domain** and enter `farmdefenders.org`, then turn on **Enforce
-   HTTPS** once it is available. With Actions-based deployment, this setting replaces a `CNAME` file,
-   so the repository has none.
-2. At your DNS provider, add these records:
-   - `A` records for the apex `farmdefenders.org`: `185.199.108.153`, `185.199.109.153`,
-     `185.199.110.153`, `185.199.111.153`
+**Status: not switched yet.** `farmdefenders.org` still points to the old WordPress server; the new site
+is served at `https://<you>.github.io/<repo>/`.
+
+Do the steps below together, when you're ready to switch. As soon as the custom domain is set in
+step 1, the `github.io` address starts redirecting to `farmdefenders.org`. Until the DNS change in
+step 2 takes effect, that means visitors land on the old site. The domain's DNS is in Amazon Route 53,
+and its records have a 5-minute TTL, so the switch is quick.
+
+1. Go to **Settings → Pages → Custom domain** and enter `farmdefenders.org`. Do this first, so no one
+   else can claim the domain on GitHub Pages once DNS points at GitHub. With Actions-based deployment,
+   this setting replaces a `CNAME` file, so the repository has none. To do the same from the command
+   line, run:
+
+   ```sh
+   gh api -X PUT repos/<you>/<repo>/pages -f cname=farmdefenders.org
+   ```
+
+2. In Route 53, change these records:
+   - `A` records for the apex `farmdefenders.org`: replace the old server's address with
+     `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - optional `AAAA` records: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`,
      `2606:50c0:8003::153`
-   - a `CNAME` record for `www` pointing to `<you>.github.io`
-3. Re-run the workflow. `configure-pages` then reports the custom domain, and canonical URLs and the
+   - `www`: replace the `A` record with a `CNAME` record pointing to `<you>.github.io`
+3. Once GitHub shows the certificate as issued, turn on **Enforce HTTPS**.
+4. Re-run the workflow. `configure-pages` then reports the custom domain, and canonical URLs and the
    sitemap use it.
+
+To undo step 1, run:
+
+```sh
+echo '{"cname":null}' | gh api -X PUT repos/<you>/<repo>/pages --input -
+```
 
 GitHub's [custom-domain documentation](https://docs.github.com/pages/configuring-a-custom-domain-for-your-github-pages-site)
 has current details, including domain verification.
