@@ -4,15 +4,21 @@
 import { html, type HtmlValue, type SafeHtml } from '../lib/html';
 import { imagePaths, type GalleryImage } from '../content/gallery';
 import type { PageContext } from './context';
-import { icon } from './icons';
 
-export function pageHeader(title: string, lede?: HtmlValue): SafeHtml {
-  return html`<div class="page-header">
-    <div class="container">
-      <h1 class="page-header__title">${title}</h1>
-      ${lede ? html`<p class="page-header__lede">${lede}</p>` : ''}
-    </div>
+/**
+ * The original theme's page title bar: a slate box above the content box.
+ * On the home page the bar is empty, as on the original, and the heading is
+ * kept for screen readers only.
+ */
+export function pageTitle(title: string, options: { visuallyHidden?: boolean } = {}): SafeHtml {
+  return html`<div class="box box--title">
+    <h1 class="box__title${options.visuallyHidden ? ' visually-hidden' : ''}">${title}</h1>
   </div>`;
+}
+
+/** The original theme's content box. */
+export function contentBox(inner: SafeHtml, className = ''): SafeHtml {
+  return html`<div class="${['box', 'box--content', className].filter(Boolean).join(' ')}">${inner}</div>`;
 }
 
 /** Responsive <img> for a gallery image. */
@@ -40,9 +46,9 @@ export function lightboxLink(
   className = '',
 ): SafeHtml {
   const paths = imagePaths(image);
-  return html`<a class="${['lightbox-link', className].filter(Boolean).join(' ')}" href="${ctx.url(paths.fallback)}" data-lightbox="${group}" data-full="${ctx.url(paths.large)}" data-caption="${caption}" data-width="${image.width}" data-height="${image.height}">${inner}<span class="lightbox-link__zoom">${icon('image')}</span></a>`;
+  return html`<a class="${['lightbox-link', className].filter(Boolean).join(' ')}" href="${ctx.url(paths.fallback)}" data-lightbox="${group}" data-full="${ctx.url(paths.large)}" data-caption="${caption}" data-width="${image.width}" data-height="${image.height}">${inner}</a>`;
 }
 
 export function externalLink(ctx: PageContext, href: string, label: HtmlValue, className = ''): SafeHtml {
-  return html`<a href="${href}" class="${className}" rel="noopener">${label}${icon('external', 'icon-sm')}<span class="visually-hidden"> ${ctx.i18n.t('(external site)')}</span></a>`;
+  return html`<a href="${href}" class="${className}" rel="noopener">${label}<span class="visually-hidden"> ${ctx.i18n.t('(external site)')}</span></a>`;
 }

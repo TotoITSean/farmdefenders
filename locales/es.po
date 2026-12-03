@@ -14,34 +14,22 @@ msgstr ""
 msgid "Farm Defenders is a 3D farm simulation game spanning the entire continent of Africa. Create farms in every environment, from the lush tropics to the barren deserts. Grow your crops and become wealthy all while preventing disease, pests, and maximizing yield using real-life African farming techniques. The simulation is realistic to the details of the local soil type, weather, and natural challenges."
 msgstr "Farm Defenders es un juego de simulación agrícola en 3D que abarca todo el continente africano. Crea granjas en todo tipo de entornos, desde los exuberantes trópicos hasta los desiertos más áridos. Saca adelante tus cultivos y enriquécete mientras combates enfermedades y plagas y maximizas el rendimiento con técnicas agrícolas africanas reales. La simulación reproduce fielmente los detalles del tipo de suelo local, el clima y los desafíos naturales."
 
+#. List of game genres.
 #. Used on: (every page), /, /404.html
-msgid "Farm Defenders Africa title screen"
-msgstr "Pantalla de título de Farm Defenders Africa"
+msgid "Strategy, Simulation, Sandbox"
+msgstr "Estrategia, simulación, sandbox"
 
-#. Tagline used in the browser tab title of the home page.
-#. Used on: (every page), /
-msgid "3D farm simulation game set in Africa"
-msgstr "Juego de simulación agrícola en 3D ambientado en África"
+#. Used on: (every page), /, /404.html
+msgid "To Be Announced"
+msgstr "Por confirmar"
 
-#. Used on: /
-msgid "Download the Windows beta"
-msgstr "Descarga la beta para Windows"
-
-#. Used on: /
-msgid "View all screenshots"
-msgstr "Ver todas las capturas de pantalla"
+#. Used on: (every page), /, /404.html
+msgid "Single Player"
+msgstr "Un jugador"
 
 #. Used on: /
 msgid "Explore the game"
 msgstr "Descubre el juego"
-
-#. Used on: /
-msgid "Previous screenshot"
-msgstr "Captura anterior"
-
-#. Used on: /
-msgid "Next screenshot"
-msgstr "Captura siguiente"
 
 #. Used on: /, /screen-shots/
 msgid "Navigate Africa, and farm all the major climatic zones"
@@ -84,6 +72,14 @@ msgid "Farm your field with difficult challenges – avoid tilling the field to 
 msgstr "Cultiva tu campo superando retos difíciles: evita labrar la tierra para conservar los nutrientes del suelo"
 
 #. Used on: /
+msgid "Previous screenshot"
+msgstr "Captura anterior"
+
+#. Used on: /
+msgid "Next screenshot"
+msgstr "Captura siguiente"
+
+#. Used on: /
 msgid "This game was specifically created for people who want to pursue careers in economic development (and people who like challenging strategy simulations). The bottom of the “income pyramid” represents some 1 billion of the world’s poorest persons making a living from subsistence agriculture. If we think of small farms as micro-enterprises, then smallholder farmers are entrepreneurs facing some of the world’s worst business conditions. One key to poverty alleviation is increasing the profitability of small agricultural enterprises. If you want to help the world’s poorest citizens, and you cannot beat this game, you are probably not qualified for the job! Do you want to become qualified? Then beat the game!"
 msgstr "Este juego se creó especialmente para quienes quieren hacer carrera en el desarrollo económico (y para quienes disfrutan de las simulaciones de estrategia exigentes). En la base de la «pirámide de ingresos» se encuentran unos mil millones de las personas más pobres del mundo, que viven de la agricultura de subsistencia. Si consideramos las pequeñas granjas como microempresas, los pequeños agricultores son emprendedores que se enfrentan a algunas de las peores condiciones empresariales del mundo. Una de las claves para reducir la pobreza es aumentar la rentabilidad de las pequeñas empresas agrícolas. Si quieres ayudar a los ciudadanos más pobres del mundo y no eres capaz de superar este juego, ¡probablemente no estás a la altura de ese trabajo! ¿Quieres estarlo? ¡Entonces supera el juego!"
 
@@ -101,51 +97,9 @@ msgstr "Este juego contó con el apoyo financiero de INSEAD, de la Fundación Bi
 msgid "Enjoy!"
 msgstr "¡Que lo disfrutes!"
 
-#. List of game genres.
-#. Used on: /
-msgid "Strategy, Simulation, Sandbox"
-msgstr "Estrategia, simulación, sandbox"
-
-#. Used on: /, /play-farm-defenders/
-msgid "To Be Announced"
-msgstr "Por confirmar"
-
-#. Used on: /
-msgid "Single Player"
-msgstr "Un jugador"
-
 #. Used on: (every page), /, /404.html
 msgid "About the game"
 msgstr "Acerca del juego"
-
-#. Used on: /
-msgid "At a glance"
-msgstr "De un vistazo"
-
-#. Used on: /
-msgid "Genre"
-msgstr "Género"
-
-#. Used on: /
-msgid "Beta Release Date (Windows)"
-msgstr "Fecha de lanzamiento de la beta (Windows)"
-
-#. Used on: /
-msgid "Beta Release Date (Mac)"
-msgstr "Fecha de lanzamiento de la beta (Mac)"
-
-#. Used on: /
-msgid "Game mode"
-msgstr "Modo de juego"
-
-#. Call-to-action button that leads to the download page.
-#. Used on: /
-msgid "Play Africa"
-msgstr "Juega en África"
-
-#. Used on: /
-msgid "View all videos"
-msgstr "Ver todos los videos"
 
 #. Operating system (label in the system requirements).
 #. Used on: /
@@ -232,9 +186,26 @@ msgstr "Requisitos para Mac"
 msgid "System requirements"
 msgstr "Requisitos del sistema"
 
+#. A label followed by its value, e.g. "Genre: Strategy". Adjust the colon and spacing to your language.
 #. Used on: (every page), /, /404.html
+msgid "{label}: {value}"
+msgstr "{label}: {value}"
+
+#. Used on: /
 msgid "Home"
 msgstr "Inicio"
+
+#. Used on: (every page), /, /404.html
+msgid "Genre"
+msgstr "Género"
+
+#. Used on: (every page), /, /404.html
+msgid "Beta Release Date (Windows)"
+msgstr "Fecha de lanzamiento de la beta (Windows)"
+
+#. Used on: (every page), /, /404.html
+msgid "Beta Release Date (Mac)"
+msgstr "Fecha de lanzamiento de la beta (Mac)"
 
 #. Search status, announced to screen readers. {count} is a number, {query} the search terms.
 #. Used on: (browser scripts), /404.html
@@ -287,6 +258,15 @@ msgstr "Imagen siguiente"
 msgid "Screenshot {current} of {total}"
 msgstr "Captura {current} de {total}"
 
+#. Tagline used in the browser tab title of the home page.
+#. Used on: (every page)
+msgid "3D farm simulation game set in Africa"
+msgstr "Juego de simulación agrícola en 3D ambientado en África"
+
+#. Used on: (every page), /404.html
+msgid "Farm Defenders Africa title screen"
+msgstr "Pantalla de título de Farm Defenders Africa"
+
 #. Used on: (every page), /404.html
 msgid "Skip to main content"
 msgstr "Saltar al contenido principal"
@@ -332,23 +312,32 @@ msgstr "Menú"
 msgid "Main"
 msgstr "Principal"
 
+#. Prefix read by screen readers before the current language name in the language menu button.
+#. Used on: (every page), /404.html
+msgid "Language:"
+msgstr "Idioma:"
+
 #. Used on: (every page), /404.html, /search/
 msgid "Search the site"
 msgstr "Buscar en el sitio"
-
-#. Used on: (every page), /404.html
-msgid "Search…"
-msgstr "Buscar…"
 
 #. Used on: (every page), /404.html, /search/
 msgctxt "button"
 msgid "Search"
 msgstr "Buscar"
 
-#. Prefix read by screen readers before the current language name in the language menu button.
+#. Text of the "Play Africa" picture in the sidebar, which links to the download page.
 #. Used on: (every page), /404.html
-msgid "Language:"
-msgstr "Idioma:"
+msgid "Play Africa"
+msgstr "Juega en África"
+
+#. Used on: (every page), /404.html
+msgid "View all screenshots"
+msgstr "Ver todas las capturas de pantalla"
+
+#. Used on: (every page), /404.html
+msgid "View all videos"
+msgstr "Ver todos los videos"
 
 #. Used on: (every page), /404.html
 msgid "totoGEO app (beta)"
@@ -366,23 +355,14 @@ msgstr "Alianzas"
 msgid "Contact Us"
 msgstr "Contacto"
 
-#. Used on: (every page), /404.html
-msgid "Explore"
-msgstr "Explorar"
-
-#. Used on: (every page), /404.html, /search/
-msgctxt "page title"
-msgid "Search"
-msgstr "Búsqueda"
-
-#. Used on: (every page), /404.html
-msgid "Related sites"
-msgstr "Sitios relacionados"
-
 #. Copyright line in the footer.
 #. Used on: (every page), /404.html
 msgid "© Copyright 2012 – Farm Defenders"
 msgstr "© Copyright 2012 – Farm Defenders"
+
+#. Used on: (every page), /404.html
+msgid "Related sites"
+msgstr "Sitios relacionados"
 
 #. Used on: /play-farm-defenders/
 msgid "Play Farm Defenders"
@@ -410,27 +390,6 @@ msgstr "Ejecuta el archivo descargado para instalar Farm Defenders."
 msgid "Specify the render quality for the game – Low, Medium, or High based on the quality of your computer hardware, if the game runs slowly, restart it and choose a lower quality"
 msgstr "Elige la calidad de renderizado del juego (baja, media o alta) según las prestaciones de tu equipo; si el juego funciona con lentitud, reinícialo y elige una calidad inferior"
 
-#. Used on: /play-farm-defenders/
-msgid "Download for Windows"
-msgstr "Descargar para Windows"
-
-#. Details shown under the download button. {type} is the file type, {size} the file size.
-#. Used on: /play-farm-defenders/
-msgid "Setup file ({type}, {size})"
-msgstr "Archivo de instalación ({type}, {size})"
-
-#. Used on: /play-farm-defenders/
-msgid "Mac version: {status}"
-msgstr "Versión para Mac: {status}"
-
-#. Used on: /play-farm-defenders/, /screen-shots/
-msgid "Regroup back at home and improve your village with your proceeds"
-msgstr "Vuelve a casa para reagruparte y mejora tu aldea con tus ganancias"
-
-#. Used on: /play-farm-defenders/
-msgid "Check the system requirements"
-msgstr "Consulta los requisitos del sistema"
-
 #. Browser tab title: page name and site name.
 #. Used on: (every page), /404.html
 msgid "{page} – {site}"
@@ -441,16 +400,32 @@ msgid "Screenshots from Farm Defenders and photos from our focus group. Select a
 msgstr "Capturas de pantalla de Farm Defenders y fotos de nuestro grupo focal. Selecciona una imagen para verla a tamaño completo."
 
 #. Used on: /screen-shots/
-msgid "Screenshots"
-msgstr "Capturas de pantalla"
+msgid "Our focus group learns the game and offers feedback"
+msgstr "Nuestro grupo focal aprende a jugar y nos da su opinión"
+
+#. Used on: /screen-shots/
+msgid "Two focus group participants play Farm Defenders on a laptop"
+msgstr "Dos participantes del grupo focal juegan a Farm Defenders en un equipo portátil"
 
 #. Used on: /screen-shots/
 msgid "Focus group"
 msgstr "Grupo focal"
 
 #. Used on: /screen-shots/
+msgid "A focus group participant plays Farm Defenders on a desktop computer"
+msgstr "Un participante del grupo focal juega a Farm Defenders en un equipo de escritorio"
+
+#. Used on: /screen-shots/
+msgid "Several focus group participants play the game at computers in a test room"
+msgstr "Varios participantes del grupo focal juegan con los equipos de una sala de pruebas"
+
+#. Used on: /screen-shots/
 msgid "Welcome to Farm Defenders"
 msgstr "Te damos la bienvenida a Farm Defenders"
+
+#. Used on: /screen-shots/
+msgid "Regroup back at home and improve your village with your proceeds"
+msgstr "Vuelve a casa para reagruparte y mejora tu aldea con tus ganancias"
 
 #. Used on: /screen-shots/
 msgid "Take advantage of farming with animals"
@@ -467,22 +442,6 @@ msgstr "Vence la erosión con técnicas naturales modernas"
 #. Used on: /screen-shots/
 msgid "Rotate different crops for maximum potential"
 msgstr "Rota distintos cultivos para aprovechar todo su potencial"
-
-#. Used on: /screen-shots/
-msgid "Our focus group learns the game and offers feedback"
-msgstr "Nuestro grupo focal aprende a jugar y nos da su opinión"
-
-#. Used on: /screen-shots/
-msgid "Two focus group participants play Farm Defenders on a laptop"
-msgstr "Dos participantes del grupo focal juegan a Farm Defenders en un equipo portátil"
-
-#. Used on: /screen-shots/
-msgid "A focus group participant plays Farm Defenders on a desktop computer"
-msgstr "Un participante del grupo focal juega a Farm Defenders en un equipo de escritorio"
-
-#. Used on: /screen-shots/
-msgid "Several focus group participants play the game at computers in a test room"
-msgstr "Varios participantes del grupo focal juegan con los equipos de una sala de pruebas"
 
 #. Used on: /gameplay/
 msgid "Farm Defenders features elements inspired by these videos. Have a look and see how farming and land management progress in Africa!"
@@ -711,6 +670,11 @@ msgid "Financial Support from"
 msgstr "Apoyo financiero"
 
 #. Used on: /search/
+msgctxt "page title"
+msgid "Search"
+msgstr "Búsqueda"
+
+#. Used on: /search/
 msgid "Search the Farm Defenders website."
 msgstr "Busca en el sitio web de Farm Defenders."
 
@@ -729,6 +693,36 @@ msgstr "Lo sentimos, no encontramos esa página. Puede que haya cambiado de dire
 #. Used on: /404.html
 msgid "Go to the home page"
 msgstr "Ir a la página de inicio"
+
+#~ msgid "Download the Windows beta"
+#~ msgstr "Descarga la beta para Windows"
+
+#~ msgid "At a glance"
+#~ msgstr "De un vistazo"
+
+#~ msgid "Game mode"
+#~ msgstr "Modo de juego"
+
+#~ msgid "Search…"
+#~ msgstr "Buscar…"
+
+#~ msgid "Explore"
+#~ msgstr "Explorar"
+
+#~ msgid "Download for Windows"
+#~ msgstr "Descargar para Windows"
+
+#~ msgid "Setup file ({type}, {size})"
+#~ msgstr "Archivo de instalación ({type}, {size})"
+
+#~ msgid "Mac version: {status}"
+#~ msgstr "Versión para Mac: {status}"
+
+#~ msgid "Check the system requirements"
+#~ msgstr "Consulta los requisitos del sistema"
+
+#~ msgid "Screenshots"
+#~ msgstr "Capturas de pantalla"
 
 #~ msgid "Close menu"
 #~ msgstr "Cerrar menú"

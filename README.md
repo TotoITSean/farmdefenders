@@ -6,11 +6,12 @@ simulation game set across Africa.
 It is a static site written in TypeScript and deployed to GitHub Pages. This version replaces the old
 WordPress site. It keeps the same content and adds the following:
 
-- **A modern, responsive design.** It is mobile first, has light and dark themes, and works without
-  JavaScript.
+- **The original look, now mobile friendly.** The design recreates the old site's theme (see
+  [Design](#design)). Below 960 px the fixed layout becomes a single fluid column with a menu button.
+  The site works without JavaScript.
 - **Accessibility.** The target is WCAG 2.2 AA. The site has a skip link and landmarks, and it can be
-  used with the keyboard alone. Contrast is checked in both themes. The site respects reduced motion,
-  forced colours and 320 px reflow. Automated axe-core tests run on every page.
+  used with the keyboard alone. Text meets AA contrast. The site respects reduced motion, forced colours
+  and 320 px reflow. Automated axe-core tests run on every page.
 - **Internationalisation.** Translations live in gettext `.po` files. The site is published in English,
   French, Spanish, Portuguese, Swahili and Arabic. Arabic uses a right-to-left layout.
 - **Site search.** Each language has its own index and search page. Matching ignores accents and Arabic
@@ -26,6 +27,7 @@ WordPress site. It keeps the same content and adds the following:
 - [Editing content](#editing-content)
 - [Translations (i18n)](#translations-i18n)
 - [Search](#search)
+- [Design](#design)
 - [Accessibility](#accessibility)
 - [Deployment (GitHub Pages)](#deployment-github-pages)
 - [Content notes](#content-notes)
@@ -56,10 +58,10 @@ npm run preview    # http://localhost:8080/
 | `npm run typecheck` | Type-checks all TypeScript (`tsc --noEmit`). |
 | `npm test` | Runs the unit tests: plural rules, message format, search, legacy URLs and the rendered site. |
 | `npm run test:links` | Checks every internal link, image and `#anchor` in `dist/`. Add `-- --external` to also check external links. |
-| `npm run test:e2e` | Browser tests with Playwright. They run axe-core accessibility checks on every page in every language (plus the English and Arabic pages in dark mode), check for horizontal overflow at 320 and 1024 px, and test search (English and Arabic), the lightbox, the carousel in both directions, the language switch, legacy redirects and the 404 page. Install Chromium first with `npx playwright install chromium`. |
+| `npm run test:e2e` | Browser tests with Playwright. They run axe-core accessibility checks on every page in every language (and on small screens with the menu open), check for horizontal overflow at 320 and 1024 px, check that the navigation bar stays on one row from 960 px, and test search (English and Arabic), the lightbox, the carousel in both directions, the language switch, legacy redirects and the 404 page. Install Chromium first with `npx playwright install chromium`. |
 | `npm run i18n:extract` | Regenerates `locales/messages.pot` and merges new strings into every `.po` file. |
 | `npm run i18n:check` | Validates the `.po` files. Add `-- --strict` to also fail on untranslated strings, or `-- --locale=fr` to check one language. |
-| `npm run screenshots` | Takes full-page screenshots of every page at 360 and 1280 px and saves them in `screenshots/`. Add `-- --locales=ar --scheme=dark` to narrow the run. |
+| `npm run screenshots` | Takes full-page screenshots of every page at 360 and 1280 px and saves them in `screenshots/`. Add `-- --locales=ar --pages=home --widths=375` to narrow the run. |
 | `npm run check` | Runs typecheck, unit tests, the i18n check, the build and the link check in one go. |
 
 ## Project structure
@@ -75,7 +77,7 @@ src/
   i18n/              locales, .po loading, translator, strings used by browser scripts
   lib/               shared by the build and the browser: HTML escaping, plural rules,
                      message format, text normalisation, search engine
-  client/            browser code (menu, language menu, carousel, lightbox, videos, search, 404)
+  client/            browser code (menu, language menu, slider, lightbox, videos, search, 404)
   styles/main.css    the stylesheet (CSS logical properties only, so RTL needs no extra CSS)
 tests/unit/          node:test unit tests
 tests/e2e/           Playwright + axe-core browser tests
@@ -170,7 +172,7 @@ Set `dir: 'rtl'` on the locale. The layout already handles right-to-left because
 
 - The stylesheet uses only logical properties (`margin-inline-start`, `inset-inline-end`, …).
 - Direction-dependent icons are mirrored.
-- The carousel, the lightbox arrow keys and the step numbers follow the reading direction.
+- The slider, the lightbox arrow keys and the step numbers follow the reading direction.
 - Latin-script runs, such as names, product names and versions, are isolated with `<bdi>`.
 
 ## Search
@@ -179,8 +181,40 @@ Set `dir: 'rtl'` on the locale. The layout already handles right-to-left because
 video, credit role and translator. The search page (`/<lang>/search/?q=…`) loads it and ranks matches,
 giving title matches more weight than body matches. Matching ignores case and accents. For Arabic it
 also ignores harakat, hamza variants and tatweel. Results are announced through a live region. The
-search form in the header (on every page except the search page itself) is a plain GET form, so it
-works without JavaScript.
+search box at the top of the sidebar (above the content on small screens, and left out on the search
+page itself) is a plain GET form, so it works without JavaScript.
+
+## Design
+
+The look recreates the original WordPress site, which used the "Chip Zero" theme by TutorialChip:
+
+- **Page:** a dark navy page, the jungle "Farm Defenders" banner and a black navigation bar.
+- **Columns:** a 960 px two-column body. The content sits in slate boxes with bevelled borders, under a
+  title bar. The sidebar has the search box and the "Play Africa" widget.
+- **Details:** an orange quote box, Arial at 13 px, and Trebuchet MS for the slider captions and video
+  titles.
+- **Images:** the banner, the "Play Africa" picture and the single-player icon come from the old site
+  and live in `public/images/theme/`.
+
+Some things are new or differ from the original:
+
+- **Small screens:** below 960 px the layout is a single column and the menu folds behind a button. The
+  text is larger (15 px), and buttons and menu items are at least 44 px tall.
+- **Contrast:** three colours were adjusted slightly so text meets WCAG AA contrast.
+
+  | Use | Original | Now |
+  | --- | --- | --- |
+  | Navigation links | `#5b709b` | `#8093b8` |
+  | Links on slate | `#8dbad1` | `#8fbbd2` |
+  | Quote box | `#db550c` | `#ca4e0b` |
+
+  Links inside paragraphs are underlined, so they don't rely on colour alone.
+- **Added:** the language menu at the end of the navigation bar.
+- **Removed:** the "Members" widget (login and RSS) and the comment boxes.
+- **Slider:** it never moves on its own. The thumbnail strip is for mouse and touch; keyboard and
+  screen-reader users get the previous and next buttons and the arrow keys.
+
+All styles are in `src/styles/main.css`, starting with a short block of colour and size variables.
 
 ## Accessibility
 
@@ -192,15 +226,15 @@ The target is **WCAG 2.2 AA**:
   `aria-expanded` and closes with Escape.
 - **Image viewer:** a native `<dialog>` that traps focus, closes with Escape and restores focus when
   closed.
-- **Motion:** no autoplaying media and no auto-rotating slides. The carousel only moves when the visitor
+- **Motion:** no autoplaying media and no auto-rotating slides. The slider only moves when the visitor
   uses its buttons. `prefers-reduced-motion` is respected.
 - **Videos:** a video loads only when the visitor presses play. Each player is an `<iframe>` with a
   title, using the privacy-enhanced `youtube-nocookie.com` domain.
-- **Colour:** contrast was checked in light and dark themes. Forced-colours mode is supported.
+- **Colour:** text meets AA contrast. A few original colours were adjusted for this (see [Design](#design)). Forced-colours mode is supported.
 - **Without JavaScript:** content works. Links to images open the full-size file, and video thumbnails
   link to YouTube.
 
-The `npm run test:e2e` suite runs axe-core on every page in every language in light mode, and on the English and Arabic pages in dark mode. It fails on any violation.
+The `npm run test:e2e` suite runs axe-core on every page in every language, and on small screens with the menu open. It fails on any violation.
 Automated checks don't catch everything, so test with a real screen reader before major changes.
 
 ## Deployment (GitHub Pages)

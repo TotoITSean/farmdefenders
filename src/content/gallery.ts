@@ -10,6 +10,8 @@ export interface GalleryImage {
   caption: string;
   /** Alternative text, when it should differ from the caption. */
   alt?: string;
+  /** False to hide the caption under the picture (the original page had none for it). */
+  showCaption?: boolean;
   /** Directory under public/images. */
   dir: 'screens' | 'photos';
   width: number;
@@ -27,10 +29,11 @@ const screen = (slug: string, caption: string): GalleryImage => ({
   smallWidth: 480,
 });
 
-const photo = (slug: string, caption: string, alt: string): GalleryImage => ({
+const photo = (slug: string, caption: string, alt: string, showCaption = true): GalleryImage => ({
   slug,
   caption,
   alt,
+  showCaption,
   dir: 'photos',
   width: 1024,
   height: 768,
@@ -47,11 +50,13 @@ export const FOCUS_GROUP: readonly GalleryImage[] = [
     'focus-group-2',
     'Focus group',
     'A focus group participant plays Farm Defenders on a desktop computer',
+    false,
   ),
   photo(
     'focus-group-3',
     'Focus group',
     'Several focus group participants play the game at computers in a test room',
+    false,
   ),
 ];
 

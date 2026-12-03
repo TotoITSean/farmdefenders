@@ -55,24 +55,35 @@ after(async () => {
 const urls = LOCALES.flatMap((locale) => ROUTES.map((route) => ({ locale, route, url: `${SITE}${localePrefix(locale)}${route.slug}` })));
 
 describe('accessibility (axe-core, WCAG 2.2 AA)', () => {
-  for (const scheme of ['light', 'dark'] as const) {
-    it(`has no violations on any page (${scheme} mode)`, async () => {
-      const { context, page } = await newPage({ colorScheme: scheme, viewport: { width: 1280, height: 900 } });
-      const failures: string[] = [];
-      const targets = scheme === 'light' ? urls : urls.filter((u) => ['en', 'ar'].includes(u.locale.code));
-      for (const { url } of [...targets, { url: `${SITE}does-not-exist/` }]) {
-        await page.goto(url, { waitUntil: 'load' });
-        const results = await new AxeBuilder({ page })
-          .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
-          .analyze();
-        for (const violation of results.violations) {
-          failures.push(`${url}: [${violation.id}] ${violation.help} — ${violation.nodes.map((n) => n.target.join(' ')).slice(0, 3).join(', ')}`);
-        }
+  // The design (like the original site) is dark only, so one pass covers it.
+  it('has no violations on any page', async () => {
+    const { context, page } = await newPage({ viewport: { width: 1280, height: 900 } });
+    const failures: string[] = [];
+    for (const { url } of [...urls, { url: `${SITE}does-not-exist/` }]) {
+      await page.goto(url, { waitUntil: 'load' });
+      const results = await new AxeBuilder({ page })
+        .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
+        .analyze();
+      for (const violation of results.violations) {
+        failures.push(`${url}: [${violation.id}] ${violation.help} — ${violation.nodes.map((n) => n.target.join(' ')).slice(0, 3).join(', ')}`);
       }
-      await context.close();
-      assert.deepEqual(failures, []);
-    });
-  }
+    }
+    await context.close();
+    assert.deepEqual(failures, []);
+  });
+
+  it('has no violations on small screens with the menu open', async () => {
+    const { context, page } = await newPage({ viewport: { width: 375, height: 800 } });
+    const failures: string[] = [];
+    for (const prefix of ['', 'ar/']) {
+      await page.goto(`${SITE}${prefix}`);
+      await page.click('.menu-toggle');
+      const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+      failures.push(...results.violations.map((v) => `${prefix || 'en'}: [${v.id}] ${v.help}`));
+    }
+    await context.close();
+    assert.deepEqual(failures, []);
+  });
 });
 
 describe('responsive layout', () => {
@@ -90,19 +101,21 @@ describe('responsive layout', () => {
     });
   }
 
-  it('keeps the desktop navigation on one row in every language', async () => {
-    const { context, page } = await newPage({ viewport: { width: 1024, height: 800 } });
+  it('keeps the navigation bar on one row in every language on wide screens', async () => {
     const problems: string[] = [];
-    for (const locale of LOCALES) {
-      await page.goto(`${SITE}${localePrefix(locale)}`);
-      const { rows, header } = await page.evaluate(() => {
-        const tops = new Set([...document.querySelectorAll('.main-nav a')].map((a) => Math.round(a.getBoundingClientRect().top)));
-        return { rows: tops.size, header: Math.round(document.querySelector('.site-header')!.getBoundingClientRect().height) };
-      });
-      if (rows !== 1) problems.push(`${locale.code}: main navigation wraps onto ${rows} rows`);
-      if (header > 160) problems.push(`${locale.code}: header is ${header}px tall`);
+    for (const width of [960, 1280]) {
+      const { context, page } = await newPage({ viewport: { width, height: 800 } });
+      for (const locale of LOCALES) {
+        await page.goto(`${SITE}${localePrefix(locale)}`);
+        const { rows, bar } = await page.evaluate(() => {
+          const tops = new Set([...document.querySelectorAll('.main-nav a')].map((a) => Math.round(a.getBoundingClientRect().top)));
+          return { rows: tops.size, bar: Math.round(document.querySelector('.navbar')!.getBoundingClientRect().height) };
+        });
+        if (rows !== 1) problems.push(`${width}px ${locale.code}: navigation wraps onto ${rows} rows`);
+        if (bar > 40) problems.push(`${width}px ${locale.code}: navigation bar is ${bar}px tall`);
+      }
+      await context.close();
     }
-    await context.close();
     assert.deepEqual(problems, []);
   });
 
@@ -138,10 +151,10 @@ describe('search', () => {
     await page.locator('.search-result').first().waitFor();
     assert.match(await page.locator('#search-status').innerText(), /result/);
     assert.ok((await page.locator('.search-result mark').count()) > 0);
-    // The header form submits to the search page.
+    // The sidebar search box submits to the search page.
     await page.goto(SITE);
-    await page.fill('#header-search-input', 'coffee');
-    await page.press('#header-search-input', 'Enter');
+    await page.fill('#site-search-input', 'coffee');
+    await page.press('#site-search-input', 'Enter');
     await page.waitForURL(/search\/\?q=coffee/);
     await page.locator('.search-result').first().waitFor();
     await context.close();

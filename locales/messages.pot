@@ -13,33 +13,21 @@ msgstr ""
 msgid "Farm Defenders is a 3D farm simulation game spanning the entire continent of Africa. Create farms in every environment, from the lush tropics to the barren deserts. Grow your crops and become wealthy all while preventing disease, pests, and maximizing yield using real-life African farming techniques. The simulation is realistic to the details of the local soil type, weather, and natural challenges."
 msgstr ""
 
+#. List of game genres.
 #. Used on: (every page), /, /404.html
-msgid "Farm Defenders Africa title screen"
+msgid "Strategy, Simulation, Sandbox"
 msgstr ""
 
-#. Tagline used in the browser tab title of the home page.
-#. Used on: (every page), /
-msgid "3D farm simulation game set in Africa"
+#. Used on: (every page), /, /404.html
+msgid "To Be Announced"
 msgstr ""
 
-#. Used on: /
-msgid "Download the Windows beta"
-msgstr ""
-
-#. Used on: /
-msgid "View all screenshots"
+#. Used on: (every page), /, /404.html
+msgid "Single Player"
 msgstr ""
 
 #. Used on: /
 msgid "Explore the game"
-msgstr ""
-
-#. Used on: /
-msgid "Previous screenshot"
-msgstr ""
-
-#. Used on: /
-msgid "Next screenshot"
 msgstr ""
 
 #. Used on: /, /screen-shots/
@@ -83,6 +71,14 @@ msgid "Farm your field with difficult challenges – avoid tilling the field to 
 msgstr ""
 
 #. Used on: /
+msgid "Previous screenshot"
+msgstr ""
+
+#. Used on: /
+msgid "Next screenshot"
+msgstr ""
+
+#. Used on: /
 msgid "This game was specifically created for people who want to pursue careers in economic development (and people who like challenging strategy simulations). The bottom of the “income pyramid” represents some 1 billion of the world’s poorest persons making a living from subsistence agriculture. If we think of small farms as micro-enterprises, then smallholder farmers are entrepreneurs facing some of the world’s worst business conditions. One key to poverty alleviation is increasing the profitability of small agricultural enterprises. If you want to help the world’s poorest citizens, and you cannot beat this game, you are probably not qualified for the job! Do you want to become qualified? Then beat the game!"
 msgstr ""
 
@@ -100,50 +96,8 @@ msgstr ""
 msgid "Enjoy!"
 msgstr ""
 
-#. List of game genres.
-#. Used on: /
-msgid "Strategy, Simulation, Sandbox"
-msgstr ""
-
-#. Used on: /, /play-farm-defenders/
-msgid "To Be Announced"
-msgstr ""
-
-#. Used on: /
-msgid "Single Player"
-msgstr ""
-
 #. Used on: (every page), /, /404.html
 msgid "About the game"
-msgstr ""
-
-#. Used on: /
-msgid "At a glance"
-msgstr ""
-
-#. Used on: /
-msgid "Genre"
-msgstr ""
-
-#. Used on: /
-msgid "Beta Release Date (Windows)"
-msgstr ""
-
-#. Used on: /
-msgid "Beta Release Date (Mac)"
-msgstr ""
-
-#. Used on: /
-msgid "Game mode"
-msgstr ""
-
-#. Call-to-action button that leads to the download page.
-#. Used on: /
-msgid "Play Africa"
-msgstr ""
-
-#. Used on: /
-msgid "View all videos"
 msgstr ""
 
 #. Operating system (label in the system requirements).
@@ -231,8 +185,25 @@ msgstr ""
 msgid "System requirements"
 msgstr ""
 
+#. A label followed by its value, e.g. "Genre: Strategy". Adjust the colon and spacing to your language.
 #. Used on: (every page), /, /404.html
+msgid "{label}: {value}"
+msgstr ""
+
+#. Used on: /
 msgid "Home"
+msgstr ""
+
+#. Used on: (every page), /, /404.html
+msgid "Genre"
+msgstr ""
+
+#. Used on: (every page), /, /404.html
+msgid "Beta Release Date (Windows)"
+msgstr ""
+
+#. Used on: (every page), /, /404.html
+msgid "Beta Release Date (Mac)"
 msgstr ""
 
 #. Search status, announced to screen readers. {count} is a number, {query} the search terms.
@@ -286,6 +257,15 @@ msgstr ""
 msgid "Screenshot {current} of {total}"
 msgstr ""
 
+#. Tagline used in the browser tab title of the home page.
+#. Used on: (every page)
+msgid "3D farm simulation game set in Africa"
+msgstr ""
+
+#. Used on: (every page), /404.html
+msgid "Farm Defenders Africa title screen"
+msgstr ""
+
 #. Used on: (every page), /404.html
 msgid "Skip to main content"
 msgstr ""
@@ -331,12 +311,13 @@ msgstr ""
 msgid "Main"
 msgstr ""
 
-#. Used on: (every page), /404.html, /search/
-msgid "Search the site"
+#. Prefix read by screen readers before the current language name in the language menu button.
+#. Used on: (every page), /404.html
+msgid "Language:"
 msgstr ""
 
-#. Used on: (every page), /404.html
-msgid "Search…"
+#. Used on: (every page), /404.html, /search/
+msgid "Search the site"
 msgstr ""
 
 #. Used on: (every page), /404.html, /search/
@@ -344,9 +325,17 @@ msgctxt "button"
 msgid "Search"
 msgstr ""
 
-#. Prefix read by screen readers before the current language name in the language menu button.
+#. Text of the "Play Africa" picture in the sidebar, which links to the download page.
 #. Used on: (every page), /404.html
-msgid "Language:"
+msgid "Play Africa"
+msgstr ""
+
+#. Used on: (every page), /404.html
+msgid "View all screenshots"
+msgstr ""
+
+#. Used on: (every page), /404.html
+msgid "View all videos"
 msgstr ""
 
 #. Used on: (every page), /404.html
@@ -365,22 +354,13 @@ msgstr ""
 msgid "Contact Us"
 msgstr ""
 
+#. Copyright line in the footer.
 #. Used on: (every page), /404.html
-msgid "Explore"
-msgstr ""
-
-#. Used on: (every page), /404.html, /search/
-msgctxt "page title"
-msgid "Search"
+msgid "© Copyright 2012 – Farm Defenders"
 msgstr ""
 
 #. Used on: (every page), /404.html
 msgid "Related sites"
-msgstr ""
-
-#. Copyright line in the footer.
-#. Used on: (every page), /404.html
-msgid "© Copyright 2012 – Farm Defenders"
 msgstr ""
 
 #. Used on: /play-farm-defenders/
@@ -409,27 +389,6 @@ msgstr ""
 msgid "Specify the render quality for the game – Low, Medium, or High based on the quality of your computer hardware, if the game runs slowly, restart it and choose a lower quality"
 msgstr ""
 
-#. Used on: /play-farm-defenders/
-msgid "Download for Windows"
-msgstr ""
-
-#. Details shown under the download button. {type} is the file type, {size} the file size.
-#. Used on: /play-farm-defenders/
-msgid "Setup file ({type}, {size})"
-msgstr ""
-
-#. Used on: /play-farm-defenders/
-msgid "Mac version: {status}"
-msgstr ""
-
-#. Used on: /play-farm-defenders/, /screen-shots/
-msgid "Regroup back at home and improve your village with your proceeds"
-msgstr ""
-
-#. Used on: /play-farm-defenders/
-msgid "Check the system requirements"
-msgstr ""
-
 #. Browser tab title: page name and site name.
 #. Used on: (every page), /404.html
 msgid "{page} – {site}"
@@ -440,7 +399,11 @@ msgid "Screenshots from Farm Defenders and photos from our focus group. Select a
 msgstr ""
 
 #. Used on: /screen-shots/
-msgid "Screenshots"
+msgid "Our focus group learns the game and offers feedback"
+msgstr ""
+
+#. Used on: /screen-shots/
+msgid "Two focus group participants play Farm Defenders on a laptop"
 msgstr ""
 
 #. Used on: /screen-shots/
@@ -448,7 +411,19 @@ msgid "Focus group"
 msgstr ""
 
 #. Used on: /screen-shots/
+msgid "A focus group participant plays Farm Defenders on a desktop computer"
+msgstr ""
+
+#. Used on: /screen-shots/
+msgid "Several focus group participants play the game at computers in a test room"
+msgstr ""
+
+#. Used on: /screen-shots/
 msgid "Welcome to Farm Defenders"
+msgstr ""
+
+#. Used on: /screen-shots/
+msgid "Regroup back at home and improve your village with your proceeds"
 msgstr ""
 
 #. Used on: /screen-shots/
@@ -465,22 +440,6 @@ msgstr ""
 
 #. Used on: /screen-shots/
 msgid "Rotate different crops for maximum potential"
-msgstr ""
-
-#. Used on: /screen-shots/
-msgid "Our focus group learns the game and offers feedback"
-msgstr ""
-
-#. Used on: /screen-shots/
-msgid "Two focus group participants play Farm Defenders on a laptop"
-msgstr ""
-
-#. Used on: /screen-shots/
-msgid "A focus group participant plays Farm Defenders on a desktop computer"
-msgstr ""
-
-#. Used on: /screen-shots/
-msgid "Several focus group participants play the game at computers in a test room"
 msgstr ""
 
 #. Used on: /gameplay/
@@ -707,6 +666,11 @@ msgstr ""
 
 #. Used on: /credits/
 msgid "Financial Support from"
+msgstr ""
+
+#. Used on: /search/
+msgctxt "page title"
+msgid "Search"
 msgstr ""
 
 #. Used on: /search/

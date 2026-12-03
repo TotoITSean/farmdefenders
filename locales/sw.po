@@ -14,34 +14,22 @@ msgstr ""
 msgid "Farm Defenders is a 3D farm simulation game spanning the entire continent of Africa. Create farms in every environment, from the lush tropics to the barren deserts. Grow your crops and become wealthy all while preventing disease, pests, and maximizing yield using real-life African farming techniques. The simulation is realistic to the details of the local soil type, weather, and natural challenges."
 msgstr "Farm Defenders ni mchezo wa 3D wa uigaji wa kilimo unaoenea katika bara zima la Afrika. Anzisha mashamba katika kila aina ya mazingira, kuanzia maeneo ya tropiki yenye rutuba na uoto mwingi hadi majangwa makavu. Panda mazao yako na uwe tajiri huku ukizuia magonjwa na wadudu waharibifu, na ukiongeza mavuno kwa kutumia mbinu halisi za kilimo za Kiafrika. Uigaji huu ni halisi hadi kwenye maelezo madogo ya aina ya udongo wa eneo husika, hali ya hewa na changamoto za kimaumbile."
 
+#. List of game genres.
 #. Used on: (every page), /, /404.html
-msgid "Farm Defenders Africa title screen"
-msgstr "Skrini ya mwanzo ya Farm Defenders Africa"
+msgid "Strategy, Simulation, Sandbox"
+msgstr "Mikakati, Uigaji, Uchezaji huria"
 
-#. Tagline used in the browser tab title of the home page.
-#. Used on: (every page), /
-msgid "3D farm simulation game set in Africa"
-msgstr "Mchezo wa 3D wa uigaji wa kilimo barani Afrika"
+#. Used on: (every page), /, /404.html
+msgid "To Be Announced"
+msgstr "Bado kutangazwa"
 
-#. Used on: /
-msgid "Download the Windows beta"
-msgstr "Pakua toleo la majaribio (beta) la Windows"
-
-#. Used on: /
-msgid "View all screenshots"
-msgstr "Tazama picha zote za skrini"
+#. Used on: (every page), /, /404.html
+msgid "Single Player"
+msgstr "Mchezaji mmoja"
 
 #. Used on: /
 msgid "Explore the game"
 msgstr "Gundua mchezo"
-
-#. Used on: /
-msgid "Previous screenshot"
-msgstr "Picha ya skrini iliyotangulia"
-
-#. Used on: /
-msgid "Next screenshot"
-msgstr "Picha ya skrini inayofuata"
 
 #. Used on: /, /screen-shots/
 msgid "Navigate Africa, and farm all the major climatic zones"
@@ -84,6 +72,14 @@ msgid "Farm your field with difficult challenges – avoid tilling the field to 
 msgstr "Kabili changamoto ngumu shambani mwako – epuka kutifua udongo ili kuhifadhi virutubisho ndani yake"
 
 #. Used on: /
+msgid "Previous screenshot"
+msgstr "Picha ya skrini iliyotangulia"
+
+#. Used on: /
+msgid "Next screenshot"
+msgstr "Picha ya skrini inayofuata"
+
+#. Used on: /
 msgid "This game was specifically created for people who want to pursue careers in economic development (and people who like challenging strategy simulations). The bottom of the “income pyramid” represents some 1 billion of the world’s poorest persons making a living from subsistence agriculture. If we think of small farms as micro-enterprises, then smallholder farmers are entrepreneurs facing some of the world’s worst business conditions. One key to poverty alleviation is increasing the profitability of small agricultural enterprises. If you want to help the world’s poorest citizens, and you cannot beat this game, you are probably not qualified for the job! Do you want to become qualified? Then beat the game!"
 msgstr "Mchezo huu umeundwa mahususi kwa ajili ya watu wanaotaka kujenga taaluma katika maendeleo ya kiuchumi (na watu wanaopenda michezo ya uigaji wa kimkakati yenye changamoto). Sehemu ya chini kabisa ya “piramidi ya kipato” inawakilisha takriban watu bilioni 1 walio maskini zaidi duniani, wanaojipatia riziki kutokana na kilimo cha kujikimu. Tukiyachukulia mashamba madogo kuwa biashara ndogondogo, basi wakulima wadogo ni wajasiriamali wanaokabiliwa na baadhi ya mazingira mabaya zaidi ya kufanya biashara duniani. Mojawapo ya funguo muhimu za kupunguza umaskini ni kuongeza faida ya biashara ndogo za kilimo. Ikiwa unataka kuwasaidia raia maskini zaidi duniani, na huwezi kuushinda mchezo huu, basi huenda huna sifa za kufanya kazi hiyo! Je, unataka kupata sifa hizo? Basi ushinde mchezo huu!"
 
@@ -101,51 +97,9 @@ msgstr "Mchezo huu ulifadhiliwa kifedha na INSEAD, Wakfu wa Bill na Melinda Gate
 msgid "Enjoy!"
 msgstr "Furahia!"
 
-#. List of game genres.
-#. Used on: /
-msgid "Strategy, Simulation, Sandbox"
-msgstr "Mikakati, Uigaji, Uchezaji huria"
-
-#. Used on: /, /play-farm-defenders/
-msgid "To Be Announced"
-msgstr "Bado kutangazwa"
-
-#. Used on: /
-msgid "Single Player"
-msgstr "Mchezaji mmoja"
-
 #. Used on: (every page), /, /404.html
 msgid "About the game"
 msgstr "Kuhusu mchezo"
-
-#. Used on: /
-msgid "At a glance"
-msgstr "Kwa ufupi"
-
-#. Used on: /
-msgid "Genre"
-msgstr "Aina"
-
-#. Used on: /
-msgid "Beta Release Date (Windows)"
-msgstr "Tarehe ya kutolewa kwa toleo la majaribio (Windows)"
-
-#. Used on: /
-msgid "Beta Release Date (Mac)"
-msgstr "Tarehe ya kutolewa kwa toleo la majaribio (Mac)"
-
-#. Used on: /
-msgid "Game mode"
-msgstr "Mtindo wa kucheza"
-
-#. Call-to-action button that leads to the download page.
-#. Used on: /
-msgid "Play Africa"
-msgstr "Cheza Afrika"
-
-#. Used on: /
-msgid "View all videos"
-msgstr "Tazama video zote"
 
 #. Operating system (label in the system requirements).
 #. Used on: /
@@ -232,9 +186,26 @@ msgstr "Mahitaji ya Mac"
 msgid "System requirements"
 msgstr "Mahitaji ya mfumo"
 
+#. A label followed by its value, e.g. "Genre: Strategy". Adjust the colon and spacing to your language.
 #. Used on: (every page), /, /404.html
+msgid "{label}: {value}"
+msgstr "{label}: {value}"
+
+#. Used on: /
 msgid "Home"
 msgstr "Mwanzo"
+
+#. Used on: (every page), /, /404.html
+msgid "Genre"
+msgstr "Aina"
+
+#. Used on: (every page), /, /404.html
+msgid "Beta Release Date (Windows)"
+msgstr "Tarehe ya kutolewa kwa toleo la majaribio (Windows)"
+
+#. Used on: (every page), /, /404.html
+msgid "Beta Release Date (Mac)"
+msgstr "Tarehe ya kutolewa kwa toleo la majaribio (Mac)"
 
 #. Search status, announced to screen readers. {count} is a number, {query} the search terms.
 #. Used on: (browser scripts), /404.html
@@ -287,6 +258,15 @@ msgstr "Picha inayofuata"
 msgid "Screenshot {current} of {total}"
 msgstr "Picha ya skrini {current} kati ya {total}"
 
+#. Tagline used in the browser tab title of the home page.
+#. Used on: (every page)
+msgid "3D farm simulation game set in Africa"
+msgstr "Mchezo wa 3D wa uigaji wa kilimo barani Afrika"
+
+#. Used on: (every page), /404.html
+msgid "Farm Defenders Africa title screen"
+msgstr "Skrini ya mwanzo ya Farm Defenders Africa"
+
 #. Used on: (every page), /404.html
 msgid "Skip to main content"
 msgstr "Ruka hadi maudhui makuu"
@@ -332,23 +312,32 @@ msgstr "Menyu"
 msgid "Main"
 msgstr "Menyu kuu"
 
+#. Prefix read by screen readers before the current language name in the language menu button.
+#. Used on: (every page), /404.html
+msgid "Language:"
+msgstr "Lugha:"
+
 #. Used on: (every page), /404.html, /search/
 msgid "Search the site"
 msgstr "Tafuta kwenye tovuti"
-
-#. Used on: (every page), /404.html
-msgid "Search…"
-msgstr "Tafuta…"
 
 #. Used on: (every page), /404.html, /search/
 msgctxt "button"
 msgid "Search"
 msgstr "Tafuta"
 
-#. Prefix read by screen readers before the current language name in the language menu button.
+#. Text of the "Play Africa" picture in the sidebar, which links to the download page.
 #. Used on: (every page), /404.html
-msgid "Language:"
-msgstr "Lugha:"
+msgid "Play Africa"
+msgstr "Cheza Afrika"
+
+#. Used on: (every page), /404.html
+msgid "View all screenshots"
+msgstr "Tazama picha zote za skrini"
+
+#. Used on: (every page), /404.html
+msgid "View all videos"
+msgstr "Tazama video zote"
 
 #. Used on: (every page), /404.html
 msgid "totoGEO app (beta)"
@@ -366,23 +355,14 @@ msgstr "Ushirikiano"
 msgid "Contact Us"
 msgstr "Wasiliana Nasi"
 
-#. Used on: (every page), /404.html
-msgid "Explore"
-msgstr "Gundua"
-
-#. Used on: (every page), /404.html, /search/
-msgctxt "page title"
-msgid "Search"
-msgstr "Utafutaji"
-
-#. Used on: (every page), /404.html
-msgid "Related sites"
-msgstr "Tovuti zinazohusiana"
-
 #. Copyright line in the footer.
 #. Used on: (every page), /404.html
 msgid "© Copyright 2012 – Farm Defenders"
 msgstr "© Hakimiliki 2012 – Farm Defenders"
+
+#. Used on: (every page), /404.html
+msgid "Related sites"
+msgstr "Tovuti zinazohusiana"
 
 #. Used on: /play-farm-defenders/
 msgid "Play Farm Defenders"
@@ -410,27 +390,6 @@ msgstr "Endesha faili ya usakinishaji ili kusakinisha Farm Defenders."
 msgid "Specify the render quality for the game – Low, Medium, or High based on the quality of your computer hardware, if the game runs slowly, restart it and choose a lower quality"
 msgstr "Chagua ubora wa michoro ya mchezo – Chini, Wastani au Juu – kulingana na ubora wa vifaa vya kompyuta yako; mchezo ukienda polepole, uanzishe upya na uchague ubora wa chini zaidi"
 
-#. Used on: /play-farm-defenders/
-msgid "Download for Windows"
-msgstr "Pakua kwa ajili ya Windows"
-
-#. Details shown under the download button. {type} is the file type, {size} the file size.
-#. Used on: /play-farm-defenders/
-msgid "Setup file ({type}, {size})"
-msgstr "Faili ya usakinishaji ({type}, {size})"
-
-#. Used on: /play-farm-defenders/
-msgid "Mac version: {status}"
-msgstr "Toleo la Mac: {status}"
-
-#. Used on: /play-farm-defenders/, /screen-shots/
-msgid "Regroup back at home and improve your village with your proceeds"
-msgstr "Rudi nyumbani ujipange upya, kisha uboreshe kijiji chako kwa mapato yako"
-
-#. Used on: /play-farm-defenders/
-msgid "Check the system requirements"
-msgstr "Angalia mahitaji ya mfumo"
-
 #. Browser tab title: page name and site name.
 #. Used on: (every page), /404.html
 msgid "{page} – {site}"
@@ -441,16 +400,32 @@ msgid "Screenshots from Farm Defenders and photos from our focus group. Select a
 msgstr "Picha za skrini za Farm Defenders na picha za kikundi chetu lengwa (focus group). Chagua picha ili kuiona kwa ukubwa kamili."
 
 #. Used on: /screen-shots/
-msgid "Screenshots"
-msgstr "Picha za skrini"
+msgid "Our focus group learns the game and offers feedback"
+msgstr "Kikundi chetu lengwa kinajifunza mchezo na kutoa maoni"
+
+#. Used on: /screen-shots/
+msgid "Two focus group participants play Farm Defenders on a laptop"
+msgstr "Washiriki wawili wa kikundi lengwa wanacheza Farm Defenders kwenye kompyuta mpakato"
 
 #. Used on: /screen-shots/
 msgid "Focus group"
 msgstr "Kikundi lengwa"
 
 #. Used on: /screen-shots/
+msgid "A focus group participant plays Farm Defenders on a desktop computer"
+msgstr "Mshiriki wa kikundi lengwa anacheza Farm Defenders kwenye kompyuta ya mezani"
+
+#. Used on: /screen-shots/
+msgid "Several focus group participants play the game at computers in a test room"
+msgstr "Washiriki kadhaa wa kikundi lengwa wanacheza mchezo kwenye kompyuta katika chumba cha majaribio"
+
+#. Used on: /screen-shots/
 msgid "Welcome to Farm Defenders"
 msgstr "Karibu Farm Defenders"
+
+#. Used on: /screen-shots/
+msgid "Regroup back at home and improve your village with your proceeds"
+msgstr "Rudi nyumbani ujipange upya, kisha uboreshe kijiji chako kwa mapato yako"
 
 #. Used on: /screen-shots/
 msgid "Take advantage of farming with animals"
@@ -467,22 +442,6 @@ msgstr "Shinda mmomonyoko wa udongo kwa kutumia mbinu za kisasa za asili"
 #. Used on: /screen-shots/
 msgid "Rotate different crops for maximum potential"
 msgstr "Panda mazao mbalimbali kwa mzunguko ili kupata tija ya juu kabisa"
-
-#. Used on: /screen-shots/
-msgid "Our focus group learns the game and offers feedback"
-msgstr "Kikundi chetu lengwa kinajifunza mchezo na kutoa maoni"
-
-#. Used on: /screen-shots/
-msgid "Two focus group participants play Farm Defenders on a laptop"
-msgstr "Washiriki wawili wa kikundi lengwa wanacheza Farm Defenders kwenye kompyuta mpakato"
-
-#. Used on: /screen-shots/
-msgid "A focus group participant plays Farm Defenders on a desktop computer"
-msgstr "Mshiriki wa kikundi lengwa anacheza Farm Defenders kwenye kompyuta ya mezani"
-
-#. Used on: /screen-shots/
-msgid "Several focus group participants play the game at computers in a test room"
-msgstr "Washiriki kadhaa wa kikundi lengwa wanacheza mchezo kwenye kompyuta katika chumba cha majaribio"
 
 #. Used on: /gameplay/
 msgid "Farm Defenders features elements inspired by these videos. Have a look and see how farming and land management progress in Africa!"
@@ -711,6 +670,11 @@ msgid "Financial Support from"
 msgstr "Wafadhili"
 
 #. Used on: /search/
+msgctxt "page title"
+msgid "Search"
+msgstr "Utafutaji"
+
+#. Used on: /search/
 msgid "Search the Farm Defenders website."
 msgstr "Tafuta kwenye tovuti ya Farm Defenders."
 
@@ -729,6 +693,36 @@ msgstr "Samahani, hatukuweza kupata ukurasa huo. Huenda ulihamishwa wakati tovut
 #. Used on: /404.html
 msgid "Go to the home page"
 msgstr "Nenda kwenye ukurasa wa mwanzo"
+
+#~ msgid "Download the Windows beta"
+#~ msgstr "Pakua toleo la majaribio (beta) la Windows"
+
+#~ msgid "At a glance"
+#~ msgstr "Kwa ufupi"
+
+#~ msgid "Game mode"
+#~ msgstr "Mtindo wa kucheza"
+
+#~ msgid "Search…"
+#~ msgstr "Tafuta…"
+
+#~ msgid "Explore"
+#~ msgstr "Gundua"
+
+#~ msgid "Download for Windows"
+#~ msgstr "Pakua kwa ajili ya Windows"
+
+#~ msgid "Setup file ({type}, {size})"
+#~ msgstr "Faili ya usakinishaji ({type}, {size})"
+
+#~ msgid "Mac version: {status}"
+#~ msgstr "Toleo la Mac: {status}"
+
+#~ msgid "Check the system requirements"
+#~ msgstr "Angalia mahitaji ya mfumo"
+
+#~ msgid "Screenshots"
+#~ msgstr "Picha za skrini"
 
 #~ msgid "Close menu"
 #~ msgstr "Funga menyu"

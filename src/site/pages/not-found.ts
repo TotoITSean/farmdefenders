@@ -2,7 +2,6 @@ import { html } from '../../lib/html';
 import { LOCALES, localePrefix, type Locale } from '../../i18n/locales';
 import type { Translator } from '../../i18n/translator';
 import type { PageContext, PageOutput } from '../context';
-import { icon } from '../icons';
 import { bind, jsonScript } from '../layout';
 
 export interface NotFoundStrings {
@@ -41,13 +40,14 @@ export function renderNotFound(ctx: PageContext, all: Map<string, Translator>): 
     if (i18n) strings[locale.code] = notFoundStrings(locale, i18n);
   }
   const own = strings[ctx.locale.code]!;
-  const body = html`<div class="container section not-found" data-not-found>
-    <p class="not-found__code" aria-hidden="true">404</p>
-    <h1 class="not-found__title" data-nf="title">${own.title}</h1>
-    <p class="not-found__message" data-nf="message">${own.message}</p>
-    <div class="not-found__actions">
-      <a class="btn btn--primary" href="${ctx.routeUrl('home')}" data-nf="home" data-nf-href="">${icon('home')}<span>${own.home}</span></a>
-      <a class="btn btn--ghost" href="${ctx.routeUrl('search')}" data-nf="search" data-nf-href="search/">${icon('search')}<span>${own.search}</span></a>
+  const body = html`<div class="not-found" data-not-found>
+    <div class="box box--title"><h1 class="box__title" data-nf="title">${own.title}</h1></div>
+    <div class="box box--content prose">
+      <p data-nf="message">${own.message}</p>
+      <ul class="plain-list" role="list">
+        <li><a href="${ctx.routeUrl('home')}" data-nf="home" data-nf-href="">${own.home}</a></li>
+        <li><a href="${ctx.routeUrl('search')}" data-nf="search" data-nf-href="search/">${own.search}</a></li>
+      </ul>
     </div>
     <script type="application/json" id="fd-not-found">${jsonScript(strings)}</script>
   </div>`;

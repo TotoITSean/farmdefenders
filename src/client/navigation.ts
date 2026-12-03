@@ -4,7 +4,8 @@
  * Without JavaScript the menu is always expanded and the language menu is a
  * plain <details> element, so everything stays usable.
  */
-const MOBILE_QUERY = '(max-width: 63.99rem)';
+/** Below this width the menu collapses behind the toggle (matches main.css). */
+const MOBILE_QUERY = '(max-width: 59.99rem)';
 
 export function initMenu(): void {
   const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');

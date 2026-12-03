@@ -1,6 +1,8 @@
 /**
- * Home page screenshot carousel: a CSS scroll-snap list enhanced with
- * previous/next buttons. It never moves on its own (WCAG 2.2.2).
+ * Home page screenshot slider: a CSS scroll-snap list enhanced with
+ * previous/next buttons and a strip of thumbnails (for pointer users; the
+ * strip is hidden from assistive technology, which uses the list itself and
+ * the buttons). It never moves on its own (WCAG 2.2.2).
  * Works the same in left-to-right and right-to-left layouts because it
  * scrolls slides into view instead of computing pixel offsets.
  */
@@ -16,9 +18,21 @@ export function initCarousels(i18n: ClientI18n): void {
     const next = section?.querySelector<HTMLButtonElement>('[data-carousel-next]');
     const status = section?.querySelector<HTMLElement>('[data-carousel-status]');
     if (!track || !slides.length || !controls || !prev || !next) return;
+    const thumbs = Array.from(section?.querySelectorAll<HTMLButtonElement>('[data-carousel-goto]') ?? []);
+    const strip = thumbs[0]?.parentElement ?? null;
 
     let current = 0;
     const visible = new Set<number>();
+
+    /** Scrolls `child` into view inside `container` only (never the page). */
+    const reveal = (container: HTMLElement, child: HTMLElement, behavior: ScrollBehavior) => {
+      const box = container.getBoundingClientRect();
+      const item = child.getBoundingClientRect();
+      if (item.left >= box.left && item.right <= box.right) return;
+      const isRtl = getComputedStyle(container).direction === 'rtl';
+      const delta = isRtl ? item.right - box.right : item.left - box.left;
+      container.scrollBy({ left: delta, behavior });
+    };
 
     const update = (announce: boolean) => {
       const first = visible.size ? Math.min(...visible) : current;
@@ -26,6 +40,9 @@ export function initCarousels(i18n: ClientI18n): void {
       current = first;
       prev.disabled = first <= 0;
       next.disabled = last >= slides.length - 1;
+      thumbs.forEach((thumb, index) => thumb.classList.toggle('is-active', index === first));
+      const active = thumbs[first];
+      if (strip && active) reveal(strip, active, prefersReducedMotion() ? 'auto' : 'smooth');
       if (announce && status) {
         status.textContent = i18n.t('carouselStatus', { current: first + 1, total: slides.length });
       }
@@ -55,11 +72,13 @@ export function initCarousels(i18n: ClientI18n): void {
       const delta = isRtl ? slideRect.right - trackRect.right : slideRect.left - trackRect.left;
       track.scrollBy({ left: delta, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
       current = target;
+      thumbs.forEach((thumb, index) => thumb.classList.toggle('is-active', index === target));
       if (status) status.textContent = i18n.t('carouselStatus', { current: target + 1, total: slides.length });
     };
 
     prev.addEventListener('click', () => go(current - 1));
     next.addEventListener('click', () => go(current + 1));
+    thumbs.forEach((thumb) => thumb.addEventListener('click', () => go(Number(thumb.dataset.carouselGoto))));
 
     track.addEventListener('keydown', (event) => {
       if (event.target !== track) return;
